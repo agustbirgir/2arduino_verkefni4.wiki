@@ -1,8 +1,8 @@
 # Verkefni 4 - I2C
 
-eg er með Tinkercadið en það eru nokkra villur sem eg fattaði ekki [her](https://www.tinkercad.com/things/9zjWZwTOyjG-frantic-densor-elzing/editel) 
+## eg er með Tinkercadið en það eru nokkra villur sem eg fattaði ekki [her](https://www.tinkercad.com/things/9zjWZwTOyjG-frantic-densor-elzing/editel) 
 
-## svör
+# svör
 * Hvað er átt við með samstilltum (e. synchronous) samskiptastaðli
   * samstilla er þar sem hægt er að senda gögn með hléum án clock signal
 * Hver er munurinn á SDA og SCL
